@@ -42,3 +42,4 @@ README.md          Project overview and instructions
 - Players guess one letter at a time.
 - Correct guesses reveal letters; wrong guesses draw parts of the hangman.
 - The game ends when the word is fully revealed or the hangman is complete.
+# hangman-game
